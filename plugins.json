@@ -1,0 +1,22 @@
+[
+    {
+        "iconUrl": "",
+        "fileHash": "sha256-cfe969aa0831559d102015aeb21bb5d216d606164a042c32e75b753741c9a873",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/nkglobalmarket/slowenglish-cloudstream",
+        "fileSize": 7085,
+        "status": 1,
+        "language": "en",
+        "authors": [
+            "nkglobalmarket"
+        ],
+        "tvTypes": [
+            "Others"
+        ],
+        "version": 2,
+        "internalName": "SlowEnglish",
+        "description": "Slow English podcast episodes listed by the developer",
+        "url": "https://raw.githubusercontent.com/nkglobalmarket/slowenglish-cloudstream/builds/SlowEnglish.cs3",
+        "name": "SlowEnglish"
+    }
+]
