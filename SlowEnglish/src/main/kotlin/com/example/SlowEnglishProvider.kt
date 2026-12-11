@@ -28,7 +28,7 @@ class SlowEnglishProvider : MainAPI() {
     override val supportedTypes = setOf(TvType.Others)
 
     // Add your own video URLs here, one per line.
-    private val episodes = listOf(
+    private val episodes: List<String> = listOf(
         // "https://www.youtube.com/watch?v=VIDEO_ID_1",
         // "https://www.youtube.com/watch?v=VIDEO_ID_2",
     )
