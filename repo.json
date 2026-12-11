@@ -1,0 +1,8 @@
+{
+  "name": "Slow English Repo",
+  "description": "Personal test repo: one provider for the Slow English channel",
+  "manifestVersion": 1,
+  "pluginLists": [
+    "https://raw.githubusercontent.com/nkglobalmarket/slowenglish-cloudstream/builds/plugins.json"
+  ]
+}
