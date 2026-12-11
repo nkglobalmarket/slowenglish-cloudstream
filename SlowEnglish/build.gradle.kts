@@ -1,5 +1,5 @@
 // Module-level settings. The root build file comes from the forked TestPlugins repo.
-version = 1
+version = 2
 
 cloudstream {
     description = "Slow English podcast episodes listed by the developer"
